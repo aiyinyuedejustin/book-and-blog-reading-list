@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="#先读这五本"><img src="assets/nav-shelf.svg" width="116" alt="全部书目"></a>
-  <a href="SOURCES.md"><img src="assets/nav-sources.svg" width="150" alt="找书网站与榜单"></a>
+  <a href="SOURCES.md"><img src="assets/nav-book-sites.svg" width="150" alt="找书网站与榜单"></a>
   <a href="articles/README.md"><img src="assets/nav-articles.svg" width="116" alt="文章选读"></a>
   <a href="EDITORIAL.md"><img src="assets/nav-selection.svg" width="116" alt="选书标准"></a>
   <a href="books/README.md"><img src="assets/nav-progress.svg" width="116" alt="阅读进度"></a>
