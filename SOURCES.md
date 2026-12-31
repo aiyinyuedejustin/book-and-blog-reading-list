@@ -85,7 +85,7 @@
 | [BooksReddit · ExperiencedDevs](https://booksreddit.com/subreddit/experienceddevs/) | 6 / 20 | 1、5、7、14、16、17 |
 | [微信读书 · 计算机](https://weread.qq.com/web/category/700000) | 6 / 20 | 3、4、5、6、7、8 |
 
-本书架的 17 本里有 8 本主要讲计算机系统、架构与可靠性。加上《软件设计的哲学》和《领域驱动设计》共 10 本。《系统之美》讲的是跨学科的反馈与延迟，归到系统思维。分类有判断空间，名次也会随时间变化。
+初版书架有 17 本，其中 8 本主要讲计算机系统、架构与可靠性。加上《软件设计的哲学》和《领域驱动设计》共 10 本。《系统之美》讲的是跨学科的反馈与延迟，归到系统思维。后来从[南大课程](nju-generative-software-engineering-2026/README.md#books)新增的 4 本里，《Google SRE》计入可靠性，另外三本分别归入程序推理、科学史和学习。按同一口径，扩充后的 21 本里有 11 本属于上述主题。分类有判断空间，名次也会随时间变化。
 
 这张表只比较入选书目的主题。HackerBooks 三个页面共享评论，Goodreads 反映读者如何归类，BooksReddit 统计提及，微信读书的分类榜随阅读情况变化。各行不相加，也不据此推算所有读者的偏好。
 
@@ -122,6 +122,7 @@
 
 ## 课程与原文
 
+- **南京大学 · 生成式软件工程**　[18 讲与 4 个实验](nju-generative-software-engineering-2026/README.md) · [按讲次查 447 条引用](nju-generative-software-engineering-2026/appendix-links.md) · [课程官网](https://jyywiki.cn/GSE/2026/)。从第 3 讲看学习方法，从第 17 讲看人如何协作和做决定。
 - **先找知识缺口**　[CS 自学指南](https://csdiy.wiki/) · [Teach Yourself Computer Science](https://teachyourselfcs.com/)。从难题定位学科，再看一门课的先修要求。
 - **设计与系统**　[斯坦福 CS190](https://web.stanford.edu/~ouster/cgi-bin/cs190-winter19/info.php) · [CMU 15-213](https://www.cs.cmu.edu/afs/cs/academic/class/15213-f15/www/syllabus/syllabus.pdf) · [威斯康星 CS537](https://pages.cs.wisc.edu/~shivaram/cs537-sp19/)。把课程项目或习题与教材配起来。
 - **并发与反馈**　[剑桥并发与分布式系统](https://www.cl.cam.ac.uk/teaching/2021/ConcDisSys/) · [多伦多大学系统思维](https://www.cs.toronto.edu/~sme/SystemsThinking/)。这些是历史学期页面，能看到教师怎样安排阅读顺序。

@@ -1,10 +1,10 @@
 [系统书房](../README.md)　/　文章与访谈
 
-# 工程现场的 20 篇选读
+# 工程现场的 24 篇选读
 
-从一个问题出发，先读一篇，再回书里找能解释它的原理。下列中文标题概括各篇的切入点，链接直达原始文章、访谈或讨论。
+从一个问题出发，先读一篇，再回书里找能解释它的原理。下列中文标题概括各篇的切入点，链接通往原始文章、论文、访谈或讨论。
 
-[流水线与反馈](#flow)　·　[设计与拆分](#design)　·　[测试与验证](#verification)　·　[建模与协作](#language)　·　[判断与评估](#judgment)
+[流水线与反馈](#flow)　·　[设计与拆分](#design)　·　[测试与验证](#verification)　·　[建模与协作](#language)　·　[判断与评估](#judgment)　·　[自动化与人](#human)
 
 <a name="flow"></a>
 
@@ -115,6 +115,30 @@
 一份数据有了多个副本，“写入完成”就有了不同含义。把一次更新、一条迟到的通知、一次读取排成时间线，看用户到底会拿到哪个版本。
 
 回到书里　[AI Engineering](../books/ai-engineering/README.md) · [Release It!](../books/release-it/README.md) · [Database Internals](../books/database-internals/README.md)
+
+<a name="human"></a>
+
+## 06　自动化之后，人还需要知道什么？
+
+这四篇来自[南京大学《生成式软件工程》](../nju-generative-software-engineering-2026/README.md)。从操作员、工程团队和最终用户三个角度，看谁有信息、谁能改规则、谁在意外发生后负责。
+
+**[21　Ironies of Automation](https://doi.org/10.1016/0005-1098(83)90046-8)**　Lisanne Bainbridge · 1983 · 英文 · [论文阅读版](https://gwern.net/doc/sociology/technology/1983-bainbridge.pdf) · [第 2 讲](https://jyywiki.cn/GSE/2026/lect2.md) · [第 11 讲](https://jyywiki.cn/GSE/2026/lect11.md)
+
+工业自动化把日常操作交给机器，复杂异常仍会落到人手里。先读讨论手工操作和监控的段落。再想一个很少出错的 Agent，半年都没有亲自操作的人接手时，靠什么重建现场？
+
+**[22　Atlassian 的 2022 年 4 月事故复盘](https://www.atlassian.com/blog/how-we-build/post-incident-review-april-2022-outage)**　Atlassian · 2022 · 英文 · [第 17 讲](https://jyywiki.cn/GSE/2026/lect17.md)
+
+一个团队给出站点编号，另一个团队以为收到的是应用编号，删除接口恰好能处理两者。读完原因分析后，画出两种编号第一次可能被混用的地方。权限、类型检查和执行前预览，分别能挡住哪一步？
+
+**[23　Malleable Software](https://www.inkandswitch.com/essay/malleable-software/)**　Geoffrey Litt 等 · Ink & Switch · 2025 · 英文 · [第 16 讲](https://jyywiki.cn/GSE/2026/lect16.md)
+
+想想自己为了适应某个软件而反复做的一件小事。如果使用者可以直接改变工具，哪条规则应该归个人，哪条必须由协作者共同维护？尝试用一个团队共用的表格来回答。
+
+**[24　Harness engineering](https://openai.com/index/harness-engineering/)**　Ryan Lopopolo · OpenAI · 2026 · 英文 · [第 8 讲](https://jyywiki.cn/GSE/2026/lect8.md)
+
+重点读团队怎样缩短 `AGENTS.md`，把具体知识分散到可检索的文档，再自动检查它们有没有过期。找出一条反复提醒 Agent 的规则，判断它适合写在入口页、留在业务文档，还是交给程序直接检查。这是一个团队的实践记录。
+
+回到书里　[Google SRE](../books/site-reliability-engineering/README.md) · [人是如何学习的](../books/how-people-learn/README.md) · [人月神话](../books/mythical-man-month/README.md)
 
 ---
 

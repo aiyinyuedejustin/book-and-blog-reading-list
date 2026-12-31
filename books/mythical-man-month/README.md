@@ -22,6 +22,8 @@ Frederick P. Brooks Jr. · 20 周年纪念版
 
 ## 接着读
 
+[南大第 4 讲课件](https://jyywiki.cn/GSE/2026/slides4.html)第 18 页把协作具体化为沟通关系。十个人两两联系，最多有 45 对。换成各组只通过一个接口交接，哪些沟通可以省掉，哪几对仍得直接商量？
+
 把[Simon Willison 的重读意见](../../articles/README.md#language)当成有待检验的猜想。再用[《领域驱动设计》](../domain-driven-design/README.md)梳理团队共享的定义。
 
 ## 阅读记录

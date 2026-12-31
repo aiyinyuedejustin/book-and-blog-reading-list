@@ -25,6 +25,8 @@ Martin Kleppmann、Chris Riccomini · 第 2 版
 
 先看[抢票实验](../../articles/README.md#verification)，再用[《领域驱动设计》](../domain-driven-design/README.md)追问“预订”到底何时占用配额。
 
+合上答案，做[选课的变式题](../how-people-learn/README.md)。试着说出在这两个故事里，同一条约束分别落在哪些数据上。
+
 ## 阅读记录
 
 每次追加一条，保留当时的判断。最近的记录放在最下方。

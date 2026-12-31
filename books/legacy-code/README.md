@@ -22,6 +22,8 @@ Michael Feathers · 原书第 1 版
 
 ## 接着读
 
+[南大第 18 讲](https://jyywiki.cn/GSE/2026/lect18.md)举了成绩单末尾逗号的例子。读完 [Feathers 对特征测试的解释](https://michaelfeathers.silvrback.com/characterization-testing)，分别列出仓库里的测试可以告诉你的事，以及需要找表格使用者才能知道的事。
+
 拿[90 次重构实验与旧系统迁移记录](../../articles/README.md#verification)对照自己的假设。先看结果，再区分哪些结论有实验支持。
 
 ## 阅读记录

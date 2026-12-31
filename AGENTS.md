@@ -9,6 +9,7 @@
 | 继续上次的阅读 | [阅读进度](books/README.md)里的「最近在读」，然后看该书末尾最后一条记录 |
 | 第一次打开 | [先读这五本](README.md#先读这五本)，或按读者指定的书与章节开始 |
 | 一起读文章 | [文章与访谈](articles/README.md)，先回到原文，再讨论可迁移的结论 |
+| 沿南大课程读 | [课程导读](nju-generative-software-engineering-2026/README.md)连接书目和实验，[课件索引](nju-generative-software-engineering-2026/appendix-links.md)保留讲次和引用页码 |
 | 扩充这份书单 | [选书说明](EDITORIAL.md)界定了收录范围，[找书网站与榜单](SOURCES.md)收录了按主题、社区和书评类型查找的入口 |
 
 ## 共读的单位是一个问题

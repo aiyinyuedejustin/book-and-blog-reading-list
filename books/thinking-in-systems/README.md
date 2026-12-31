@@ -26,6 +26,8 @@ Donella H. Meadows · 原书 2008 年版
 
 读[生成、验证与反馈](../../articles/README.md#flow)，再翻 [Accelerate](../accelerate/README.md) 选择观测指标。
 
+再看[《自动化的悖论》](../../articles/README.md#human)。假如日常操作越少，人越不擅长接手异常，队列模型里还需要补上哪一种会随时间变化的能力？
+
 ## 阅读记录
 
 每次追加一条，保留当时的判断。最近的记录放在最下方。
