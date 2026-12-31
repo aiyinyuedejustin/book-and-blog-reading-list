@@ -118,4 +118,4 @@
 
 ---
 
-[查看全部书目](../README.md#先读这五本)　·　[发现更多信源](../SOURCES.md)　·　[记录进度](../books/README.md)
+[查看全部书目](../README.md#先读这五本)　·　[找书网站与榜单](../SOURCES.md)　·　[记录进度](../books/README.md)

@@ -11,8 +11,8 @@
 
 <p align="center">
   <a href="#先读这五本"><img src="assets/nav-shelf.svg" width="116" alt="全部书目"></a>
+  <a href="SOURCES.md"><img src="assets/nav-sources.svg" width="150" alt="找书网站与榜单"></a>
   <a href="articles/README.md"><img src="assets/nav-articles.svg" width="116" alt="文章选读"></a>
-  <a href="SOURCES.md"><img src="assets/nav-sources.svg" width="116" alt="发现信源"></a>
   <a href="EDITORIAL.md"><img src="assets/nav-selection.svg" width="116" alt="选书标准"></a>
   <a href="books/README.md"><img src="assets/nav-progress.svg" width="116" alt="阅读进度"></a>
   <a href="AGENTS.md"><img src="assets/nav-together.svg" width="116" alt="共读指南"></a>
@@ -25,6 +25,12 @@
 > [!TIP]
 > **第一次来，可以只做一道题。** 每人限购四张票，系统也保证同一个座位不会卖两次。有人已经买了三张，同时打开两个窗口，各买一个不同的座位。他能买到第五张吗？<br>
 > [先在纸上推一遍](books/ddia/README.md)　→　[再看有人怎样用 Claude 复现它](https://qiita.com/bisketoriba/items/732b2203943f3b92fc32)
+
+## 找书网站与榜单
+
+**[浏览 13 个找书网站 →](SOURCES.md)**　[豆瓣读书](https://book.douban.com/tag/) · [微信读书](https://weread.qq.com/web/category) · [Goodreads](https://www.goodreads.com/choiceawards/) · [Amazon 图书榜](https://www.amazon.com/gp/bestsellers/books) · [HackerBooks](https://hackerbooks.org/top) · [Five Books](https://fivebooks.com/category/technology/)
+
+**[按 10 组主题找书 →](SOURCES.md#topics)**　[算法与数学](SOURCES.md#algorithms) · [证据与统计](SOURCES.md#evidence) · [判断与决策](SOURCES.md#decisions) · [注意力与学习](SOURCES.md#attention) · [写作与沟通](SOURCES.md#communication)
 
 ## 先读这五本
 
@@ -43,7 +49,7 @@
 
 首轮选书看当下实践、独立口碑、知识复利、长期检验和可读性。工具会换，判断一个抽象是否合适、一个系统会怎样失败、一份证据是否可信的能力仍能反复使用。遇到具体难题，下面的专题书可以提前读。
 
-[完整选书说明](EDITORIAL.md)　·　[读者调查、榜单与课程](SOURCES.md)
+[完整选书说明](EDITORIAL.md)　·　[怎样读懂不同榜单](SOURCES.md#compare)
 
 </details>
 
@@ -53,18 +59,18 @@
 
 | 方向 | 遇到这个问题时 | 翻开这本书 |
 | --- | --- | --- |
-| 计算机系统 | 一行程序怎样变成正在运行的进程？ | [深入理解计算机系统 · CSAPP](books/csapp/README.md) |
-| 计算机系统 | 总工作量相同，为什么排队体验差这么多？ | [操作系统导论 · OSTEP](books/ostep/README.md) |
-| 计算机系统 | 连续更新同一个键，读写成本落在哪里？ | [Database Internals](books/database-internals/README.md) |
-| 架构与可靠性 | 多层服务同时重试会发生什么？ | [凤凰架构](books/phoenix-architecture/README.md) |
-| 架构与可靠性 | 如何把一次局部故障关在局部？ | [Release It!](books/release-it/README.md) |
-| 架构与可靠性 | 订单和库存值得拆成两个服务吗？ | [Building Microservices](books/building-microservices/README.md) |
-| 架构与可靠性 | 已扣款却没出票，怎样处理部分成功？ | [Software Architecture: The Hard Parts](books/architecture-hard-parts/README.md) |
-| 设计与协作 | “取消订单”在不同团队里是同一件事吗？ | [领域驱动设计](books/domain-driven-design/README.md) |
-| 设计与协作 | 函数越短越容易修改吗？ | [代码整洁之道](books/clean-code/README.md) |
-| 设计与协作 | 更多人或 Agent 并行工作，谁来保持整体一致？ | [人月神话](books/mythical-man-month/README.md) |
-| 验证与交付 | 自动评分很高，用户为什么仍拿到错误答案？ | [AI Engineering](books/ai-engineering/README.md) |
-| 验证与交付 | 提交量翻倍，交付能力也翻倍了吗？ | [Accelerate](books/accelerate/README.md) |
+| 程序运行 | 一行程序怎样变成正在运行的进程？ | [深入理解计算机系统 · CSAPP](books/csapp/README.md) |
+| 操作系统 | 总工作量相同，为什么排队体验差这么多？ | [操作系统导论 · OSTEP](books/ostep/README.md) |
+| 数据库 | 连续更新同一个键，读写成本落在哪里？ | [Database Internals](books/database-internals/README.md) |
+| 分布式系统 | 多层服务同时重试会发生什么？ | [凤凰架构](books/phoenix-architecture/README.md) |
+| 故障隔离 | 如何把一次局部故障关在局部？ | [Release It!](books/release-it/README.md) |
+| 服务拆分 | 订单和库存值得拆成两个服务吗？ | [Building Microservices](books/building-microservices/README.md) |
+| 数据一致性 | 已扣款却没出票，怎样处理部分成功？ | [Software Architecture: The Hard Parts](books/architecture-hard-parts/README.md) |
+| 业务建模 | “取消订单”在不同团队里是同一件事吗？ | [领域驱动设计](books/domain-driven-design/README.md) |
+| 代码可读性 | 函数越短越容易修改吗？ | [代码整洁之道](books/clean-code/README.md) |
+| 团队协作 | 更多人或 Agent 并行工作，谁来保持整体一致？ | [人月神话](books/mythical-man-month/README.md) |
+| AI 评测 | 自动评分很高，用户为什么仍拿到错误答案？ | [AI Engineering](books/ai-engineering/README.md) |
+| 交付效能 | 提交量翻倍，交付能力也翻倍了吗？ | [Accelerate](books/accelerate/README.md) |
 
 ## 也可以从一篇文章开始
 
@@ -74,7 +80,7 @@
 | [Ousterhout 与 Martin 的公开争论](articles/README.md#language) | 两位作者意见相反时，能用同一个例子检验吗？ |
 | [Addy Osmani 谈 Agent 代码质量](articles/README.md#judgment) | 哪些事交给自动检查，哪些事需要人来判断？ |
 
-**[浏览全部 20 篇 →](articles/README.md)**　·　[沿着作者、社区和课程发现更多](SOURCES.md)
+**[浏览全部 20 篇 →](articles/README.md)**　·　[继续读作者博客](SOURCES.md#people)　·　[找课程与原文](SOURCES.md#courses)
 
 ## 读到哪里，下次就从哪里开始
 
@@ -85,5 +91,5 @@
 ---
 
 <p align="center">
-  <sub><a href="EDITORIAL.md">书房的选书原则</a>　 ·　 <a href="SOURCES.md">信源与检索路径</a>　 ·　 <a href="https://github.com/aiyinyuedejustin/book-and-blog-reading-list/issues/new">推荐一篇值得追下去的原文</a></sub>
+  <sub><a href="EDITORIAL.md">书房的选书原则</a>　 ·　 <a href="SOURCES.md">找书网站与榜单</a>　 ·　 <a href="https://github.com/aiyinyuedejustin/book-and-blog-reading-list/issues/new">推荐一篇值得追下去的原文</a></sub>
 </p>
