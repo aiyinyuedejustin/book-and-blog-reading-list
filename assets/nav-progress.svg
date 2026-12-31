@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="36" viewBox="0 0 116 36" role="img" aria-label="阅读进度">
+  <title>阅读进度</title>
+  <rect x=".5" y=".5" width="115" height="35" rx="8" fill="#10283e" stroke="#42556b"/>
+  <g transform="translate(11 8) scale(.83)" fill="none" stroke="#ffa37c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/><path d="m9 9 2 2 4-4"/></g>
+  <text x="70" y="23" text-anchor="middle" fill="#fff3db" font-family="PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-weight="600" font-size="14" letter-spacing="1">阅读进度</text>
+</svg>
