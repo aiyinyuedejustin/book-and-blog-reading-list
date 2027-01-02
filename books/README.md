@@ -4,11 +4,11 @@
 
 书目与[首页](../README.md#先读这五本)同序，前五本按建议顺序排列，其余按问题查阅。每次合上书，更新一行。具体的实验、理解和仍未解决的问题，写在书名链接指向的「阅读记录」里。
 
-**最近在读**　尚未选择。想直接试一次，可以从[《软件设计的哲学》的删除接口练习](software-design/README.md)开始。
+**最近在读**　[《软件设计的哲学》](software-design/README.md#阅读记录) · 已读完　·　[核心心得](software-design/README.md#核心心得)
 
 | 书名 | 状态 | 读到哪里 | 下一步 | 更新日期 |
 | --- | --- | --- | --- | --- |
-| [软件设计的哲学](software-design/README.md#阅读记录) | 未记录 | — | — | — |
+| [软件设计的哲学](software-design/README.md#阅读记录) | 读完 | 全书（AI 辅助阅读） | [回顾核心心得](software-design/README.md#核心心得) | 2027-01-02 |
 | [系统之美](thinking-in-systems/README.md#阅读记录) | 未记录 | — | — | — |
 | [程序员修炼之道](pragmatic-programmer/README.md#阅读记录) | 未记录 | — | — | — |
 | [数据密集型应用系统设计](ddia/README.md#阅读记录) | 未记录 | — | — | — |
